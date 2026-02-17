@@ -1,0 +1,7 @@
+{
+  "name": "QuickDrop - Dropshipping Enterprise OS",
+  "description": "Professional Dropshipping platform with advanced Admin panel and dynamic Storefront.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
